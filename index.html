@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="" />
+  <meta property="og:title" content="OMAR NAMLA HACKER 🐜" />
+  <meta property="og:description" content="" />
+  <meta property="og:type" content="website" />
+  <title>OMAR NAMLA HACKER 🐜 // TERMINAL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+
+  <!-- ============ BACKGROUND LAYERS ============ -->
+  <div id="bgLayer" class="bg-layer"></div>
+  <div class="bg-overlay"></div>
+  <canvas id="matrix" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- ============ BOOT / LOADING SCREEN ============ -->
+  <div id="boot" class="boot">
+    <div class="boot-inner">
+      <pre class="boot-ascii" aria-hidden="true">
+  ___   __  __   ___   ____
+ / _ \  |  \/  | / _ \ |  _ \
+| | | | | |\/| || (_) || |_) |
+ \___/  |_|  |_| \___/ |  _ <
+                       |_| \_\
+      </pre>
+      <div class="boot-title">INITIALIZING HACK<span id="bootCursor" class="cursor">_</span></div>
+      <div class="boot-bar"><div id="bootFill" class="boot-bar-fill"></div></div>
+      <div id="bootLog" class="boot-log" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <!-- ============ MAIN DASHBOARD ============ -->
+  <div id="app" class="app hidden">
+
+    <header class="topbar">
+      <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="brand"><span class="brand-ant">🐜</span> OMAR NAMLA HACKER <span class="brand-tag">v2.0</span></div>
+      <div class="live"><span class="pulse"></span> LIVE SESSION</div>
+    </header>
+
+    <main class="dashboard">
+
+      <section class="hero">
+        <div class="hero-badge">// UNAUTHORIZED VISUAL ACCESS — SIMULATION ONLY</div>
+        <h1 class="glitch" data-text="OMAR NAMLA HACKER">OMAR NAMLA HACKER</h1>
+        <p class="hero-sub">"I am a hacker, enter my world..." <span class="ant">🐜</span></p>
+        <div class="hero-line"></div>
+      </section>
+
+      <div class="grid">
+
+        <!-- TERMINAL PANEL -->
+        <section class="panel terminal-panel">
+          <div class="panel-head">
+            <span class="panel-title">root@omar-namla:~#</span>
+            <span class="panel-dots" aria-hidden="true">● ● ●</span>
+          </div>
+          <div id="terminal" class="terminal" aria-live="polite"></div>
+          <div class="controls">
+            <button id="replayBtn" class="btn btn-primary">▶ RUN PRANK SEQUENCE</button>
+            <button id="soundBtn" class="btn">🔊 SOUND: ON</button>
+          </div>
+        </section>
+
+        <!-- SIDE / CONTROL PANEL -->
+        <aside class="panel side-panel">
+          <div class="panel-head"><span class="panel-title">TARGET STATUS</span><span class="panel-dots">[ SIMULATED ]</span></div>
+
+          <div class="stat">
+            <div class="stat-label">SYSTEM CONTROL</div>
+            <div class="stat-value danger">COMPROMISED</div>
+            <div class="meter"><span style="width:100%"></span></div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">OWNER</div>
+            <div class="stat-value">OMAR NAMLA 🐜</div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">THREAT LEVEL</div>
+            <div class="stat-value">100% HILARIOUS</div>
+            <div class="meter"><span style="width:100%"></span></div>
+          </div>
+
+          <div class="module-grid">
+            <div class="module"><span>🔥</span> FIREWALL <b>BYPASSED*</b></div>
+            <div class="module"><span>📷</span> CAMERA <b>NOT USED</b></div>
+            <div class="module"><span>🎤</span> MIC <b>NOT USED</b></div>
+            <div class="module"><span>📁</span> FILES <b>NOT TOUCHED</b></div>
+          </div>
+
+          <div class="image-tools">
+            <div class="tools-label">// CUSTOM BACKGROUND</div>
+            <button id="uploadBtn" class="btn btn-block">🖼 UPLOAD YOUR IMAGE</button>
+            <button id="resetBgBtn" class="btn btn-block btn-ghost">↺ RESTORE DEFAULT</button>
+            <input type="file" id="imageInput" accept="image/*" hidden />
+            <p class="tools-hint">Your image stays in your browser only. Nothing is uploaded anywhere.</p>
+          </div>
+        </aside>
+      </div>
+
+      <div class="disclaimer">
+        ⚠️ <strong>100% VISUAL PRANK.</strong> This page does not hack anything, collect data, or access your files, camera, or microphone. It is a movie-style simulation made to make friends laugh. 😂
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span>OMAR NAMLA HACKER 🐜</span>
+      <span>// this is my manifesto</span>
+      <span>BUILT FOR LULZ, NOT FOR WAR</span>
+    </footer>
+  </div>
+
+  <!-- ============ FINAL "HACKED" OVERLAY ============ -->
+  <div id="hacked" class="hacked hidden" role="dialog" aria-modal="true">
+    <div class="hacked-box" lang="ar" dir="rtl">
+      <div class="hacked-kicker" data-text="SYSTEM BREACHED">SYSTEM BREACHED</div>
+      <div class="hacked-ar">عمر نملة ههكرك 😂</div>
+      <div class="hacked-ant">🐜</div>
+      <h2>جهازك دلوقتي تحت إشراف<br/><em>عمر نملة</em> 😂</h2>
+      <div class="gov-line">رقم الحكومة <b>122</b> لو عايز تبلغ وله حاجة ☎️ 😂</div>
+      <div class="hacked-actions">
+        <button id="closeHacked" class="btn btn-primary">إغلاق</button>
+        <button id="replayHacked" class="btn">إعادة العرض</button>
+      </div>
+      <div class="hacked-foot">// OMAR NAMLA HACKER — محاكاة بصرية فقط</div>
+    </div>
+  </div>
+
+  <script src="script.js?v=3"></script>
+</body>
+</html>

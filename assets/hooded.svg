@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="cloth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8f5e9" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#e8f5e9" stop-opacity="0.01"/>
+    </linearGradient>
+    <radialGradient id="void" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.35"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.1" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- hood + shoulders outer silhouette -->
+  <path d="M200 26
+           C150 26 119 68 117 118
+           C116 148 99 168 68 184
+           C42 198 28 232 26 282
+           L24 540 L376 540 L374 282
+           C372 232 358 198 332 184
+           C301 168 284 148 283 118
+           C281 68 250 26 200 26 Z"
+        fill="url(#cloth)" stroke="#dff3e4" stroke-opacity="0.55" stroke-width="2.4" filter="url(#glow)"/>
+
+  <!-- dark face void inside the hood -->
+  <path d="M200 66
+           C164 66 146 98 148 140
+           C150 178 170 204 200 210
+           C230 204 250 178 252 140
+           C254 98 236 66 200 66 Z"
+        fill="url(#void)" stroke="#dff3e4" stroke-opacity="0.40" stroke-width="1.8"/>
+
+  <!-- hood folds -->
+  <path d="M120 138 C132 176 158 202 179 212" fill="none" stroke="#dff3e4" stroke-opacity="0.28" stroke-width="1.6"/>
+  <path d="M280 138 C268 176 242 202 221 212" fill="none" stroke="#dff3e4" stroke-opacity="0.28" stroke-width="1.6"/>
+  <path d="M200 26 C186 58 182 92 184 118" fill="none" stroke="#dff3e4" stroke-opacity="0.22" stroke-width="1.4"/>
+  <path d="M200 26 C214 58 218 92 216 118" fill="none" stroke="#dff3e4" stroke-opacity="0.22" stroke-width="1.4"/>
+
+  <!-- shoulder / chest lines -->
+  <path d="M26 282 C90 248 140 238 176 246" fill="none" stroke="#dff3e4" stroke-opacity="0.30" stroke-width="1.8"/>
+  <path d="M374 282 C310 248 260 238 224 246" fill="none" stroke="#dff3e4" stroke-opacity="0.30" stroke-width="1.8"/>
+  <path d="M200 214 L200 540" fill="none" stroke="#dff3e4" stroke-opacity="0.16" stroke-width="1.4"/>
+  <path d="M120 300 C150 330 168 370 176 420" fill="none" stroke="#dff3e4" stroke-opacity="0.14" stroke-width="1.2"/>
+  <path d="M280 300 C250 330 232 370 224 420" fill="none" stroke="#dff3e4" stroke-opacity="0.14" stroke-width="1.2"/>
+
+  <!-- faint neon eye glints (purely decorative) -->
+  <path d="M172 136 L190 132" stroke="#7dff9b" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+  <path d="M210 132 L228 136" stroke="#7dff9b" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+</svg>
