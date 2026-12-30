@@ -41,7 +41,11 @@ const Sound = {
     } catch (_) { /* audio is optional — never break the prank */ }
   },
 
-  tick() { this.tone(620 + Math.random() * 320, 0.012, "square", 0.009); },
+  tick() {
+    // Louder mechanical-keyboard style click: bright snap + low thock
+    this.tone(900 + Math.random() * 500, 0.012, "square", 0.03);
+    this.tone(210 + Math.random() * 80, 0.03, "triangle", 0.07);
+  },
   connect() { this.tone(320, 0.07, "sawtooth", 0.016); this.tone(480, 0.07, "sawtooth", 0.014, 0.08); },
   scan() { this.tone(880, 0.03, "square", 0.012); this.tone(1220, 0.03, "square", 0.01, 0.07); },
   granted() { [523, 659, 784, 1046].forEach((f, i) => this.tone(f, 0.13, "triangle", 0.028, i * 0.085)); },
@@ -172,7 +176,7 @@ async function typeLine(text, cls, speed, token) {
   for (let i = 0; i < text.length; i++) {
     if (token !== seqToken) return false;
     body.textContent += text[i];
-    if (i % 3 === 0) Sound.tick();
+    if (i % 2 === 0) Sound.tick();
     terminal.scrollTop = terminal.scrollHeight;
     await sleep(speed + Math.random() * 14);
   }
