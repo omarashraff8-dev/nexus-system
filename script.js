@@ -151,7 +151,7 @@ const sequence = [
   { text: "Bypassing firewall (entirely fictional) ...", cls: "info", speed: 14, pause: 240 },
   { text: "Access granted!", cls: "ok", speed: 34, sound: "granted", pause: 400 },
   { text: "Privileges escalated to: NEXUS 🐜", cls: "ok", speed: 16, pause: 260 },
-  { text: "Your device is now under NEXUS SYSTEM supervision 😂", cls: "joke", speed: 17, pause: 420 },
+  { text: "Your device is now under Omar Kashk's supervision 😂", cls: "joke", speed: 17, pause: 420 },
   { text: "Just kidding — your device is 100% safe. 🤣", cls: "joke", speed: 14, pause: 200 }
 ];
 
