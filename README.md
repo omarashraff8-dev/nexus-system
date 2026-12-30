@@ -1,12 +1,12 @@
-﻿# OMAR KASHK HACKER 🐜
+﻿# NEXUS SYSTEM 🐜
 
 موقع مقلب بصري فقط — لوحة تحكم هاكر سينمائية للمزاح مع الأصدقاء.
 **لا اختراق حقيقي، لا جمع بيانات، لا وصول للكاميرا/الميكروفون/الملفات.**
 
 ## الرابط المنشور ✅
-https://omarashraff8-dev.github.io/omar-kashk-hacker/
+https://omarashraff8-dev.github.io/nexus-system/
 
-مستودع مستقل تمامًا عن مشروع SafehaStore، ومنشور عبر GitHub Pages بـ HTTPS.
+مستودع مستقل تمامًا عن مشروع NEXUS AI ومشروع SafehaStore، ومنشور عبر GitHub Pages بـ HTTPS.
 
 ## الملفات
 - `index.html` — الصفحة
@@ -17,7 +17,7 @@ https://omarashraff8-dev.github.io/omar-kashk-hacker/
 
 ## المعاينة المحلية
 ```bash
-cd omar-kashk-hacker
+cd nexus-system
 npx serve .
 ```
 

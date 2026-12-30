@@ -1,5 +1,5 @@
 ﻿/* =========================================================
-   OMAR KASHK HACKER 🐜 — prank logic
+   NEXUS SYSTEM 🐜 — prank logic
    Everything below is a SIMULATION. No network calls,
    no device APIs, no data collection. Just theatre. 😂
    ========================================================= */
@@ -61,7 +61,7 @@ document.addEventListener("keydown", () => Sound.ensure(), { once: true });
   const canvas = $("matrix");
   const ctx = canvas.getContext("2d");
   const fontSize = 16;
-  const glyphs = "01アイウエオカキクケコサシスセソタチツテトOMAR KASHK<>/\\[]#$%&*🐜";
+  const glyphs = "01アイウエオカキクケコサシスセソタチツテトNEXUS SYSTEM<>/\\[]#$%&*🐜";
   let cols = 0;
   let drops = [];
   let last = 0;
@@ -108,7 +108,7 @@ const bootLines = [
   "[ OK ] Mounting /dev/imagination ...",
   "[ OK ] Loading neon-green drivers ...",
   "[ OK ] Injecting cinematic pixels ...",
-  "[ OK ] Summoning Omar's ant 🐜 ...",
+  "[ OK ] Summoning NEXUS core 🐜 ...",
   "[ OK ] Bypassing common sense ...",
   "[ OK ] Establishing 100% fake uplink ..."
 ];
@@ -150,8 +150,8 @@ const sequence = [
   { text: "Enumerating ports 22, 80, 443, 1337 ... all OPEN", cls: "info", speed: 11, pause: 220 },
   { text: "Bypassing firewall (entirely fictional) ...", cls: "info", speed: 14, pause: 240 },
   { text: "Access granted!", cls: "ok", speed: 34, sound: "granted", pause: 400 },
-  { text: "Privileges escalated to: OMAR 🐜", cls: "ok", speed: 16, pause: 260 },
-  { text: "Your device is now under Omar Kashk's supervision 😂", cls: "joke", speed: 17, pause: 420 },
+  { text: "Privileges escalated to: NEXUS 🐜", cls: "ok", speed: 16, pause: 260 },
+  { text: "Your device is now under NEXUS SYSTEM supervision 😂", cls: "joke", speed: 17, pause: 420 },
   { text: "Just kidding — your device is 100% safe. 🤣", cls: "joke", speed: 14, pause: 200 }
 ];
 
