@@ -1,5 +1,5 @@
-/* =========================================================
-   OMAR NAMLA HACKER 🐜 — prank logic
+﻿/* =========================================================
+   OMAR KASHK HACKER 🐜 — prank logic
    Everything below is a SIMULATION. No network calls,
    no device APIs, no data collection. Just theatre. 😂
    ========================================================= */
@@ -57,7 +57,7 @@ document.addEventListener("keydown", () => Sound.ensure(), { once: true });
   const canvas = $("matrix");
   const ctx = canvas.getContext("2d");
   const fontSize = 16;
-  const glyphs = "01アイウエオカキクケコサシスセソタチツテトOMAR NAMLA<>/\\[]#$%&*🐜";
+  const glyphs = "01アイウエオカキクケコサシスセソタチツテトOMAR KASHK<>/\\[]#$%&*🐜";
   let cols = 0;
   let drops = [];
   let last = 0;
@@ -147,7 +147,7 @@ const sequence = [
   { text: "Bypassing firewall (entirely fictional) ...", cls: "info", speed: 14, pause: 240 },
   { text: "Access granted!", cls: "ok", speed: 34, sound: "granted", pause: 400 },
   { text: "Privileges escalated to: OMAR 🐜", cls: "ok", speed: 16, pause: 260 },
-  { text: "Your device is now under Omar Namla's supervision 😂", cls: "joke", speed: 17, pause: 420 },
+  { text: "Your device is now under Omar Kashk's supervision 😂", cls: "joke", speed: 17, pause: 420 },
   { text: "Just kidding — your device is 100% safe. 🤣", cls: "joke", speed: 14, pause: 200 }
 ];
 
